@@ -1,0 +1,15 @@
+streamlit>=1.30
+streamlit-webrtc
+numpy
+soundfile
+librosa
+matplotlib
+torch
+torchaudio
+deepfilternet
+silero-vad
+av
+pyttsx3
+gTTS
+edge-tts
+pytest

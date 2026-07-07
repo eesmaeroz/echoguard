@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  echoguard:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      # Gelistirme sirasinda kod degisikliklerini konteynere yansitmak icin
+      # (isteğe bagli, production'da kaldirilabilir)
+      - ./modules:/app/modules
+      - ./app.py:/app/app.py
